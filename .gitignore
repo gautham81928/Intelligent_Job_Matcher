@@ -1,0 +1,5 @@
+data/postings.csv
+data/companies/
+data/jobs/
+data/mappings/
+*.zip
