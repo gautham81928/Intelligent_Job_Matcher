@@ -1,0 +1,5 @@
+config,P@10,NDCG@10,vocab_size,index_mb,mean_query_ms
+Raw whitespace,0.825,0.774,243184,57.718,0.3173
+Lower + Tech Regex + SW,0.8125,0.7238,145730,43.268,0.2377
++ Sublinear TF,0.8625,0.8231,145730,43.268,0.2269
++ Bigrams,0.8625,0.8555,1486149,204.235,0.2768

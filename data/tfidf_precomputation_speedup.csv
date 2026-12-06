@@ -1,0 +1,2 @@
+N,naive_reindex_ms_per_query,precomputed_online_ms_per_query,speedup_factor
+1000,290.09,0.0776,3736.6
