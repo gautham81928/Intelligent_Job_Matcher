@@ -1,0 +1,3 @@
+N,device,torch_threads,strategy,num_windows,naive_reencode_ms_per_query,precomputed_online_ms_per_query,speedup_factor,index_save_ms,index_load_ms,index_file_mb
+1000,cpu,12,maxp,3272,12310.16,4.3534,2827.7,11.55,12.14,4.802
+1000,mps,12,maxp,3272,4369.56,4.0962,1066.7,11.09,7.4,4.802

@@ -1,0 +1,121 @@
+group,config,skill_label,P@5,P@10,NDCG@5,NDCG@10
+reference,Jaccard (default preprocessing),Information Technology,0.8,0.6,0.6608,0.5767
+reference,Jaccard (default preprocessing),Engineering,0.6,0.7,0.5148,0.6067
+reference,Jaccard (default preprocessing),Finance,0.8,0.8,0.786,0.7486
+reference,Jaccard (default preprocessing),Accounting/Auditing,1.0,1.0,1.0,1.0
+reference,Jaccard (default preprocessing),Health Care Provider,1.0,1.0,1.0,0.9576
+reference,Jaccard (default preprocessing),Marketing,0.8,0.9,0.6608,0.7799
+reference,Jaccard (default preprocessing),Human Resources,1.0,1.0,1.0,0.9014
+reference,Jaccard (default preprocessing),Sales,0.8,0.6,0.8539,0.6911
+reference,TF-IDF (sublinear TF),Information Technology,0.8,0.9,0.6608,0.6835
+reference,TF-IDF (sublinear TF),Engineering,0.8,0.8,0.6608,0.7015
+reference,TF-IDF (sublinear TF),Finance,0.6,0.7,0.5574,0.6465
+reference,TF-IDF (sublinear TF),Accounting/Auditing,1.0,1.0,1.0,1.0
+reference,TF-IDF (sublinear TF),Health Care Provider,0.8,0.8,0.8539,0.8318
+reference,TF-IDF (sublinear TF),Marketing,1.0,1.0,0.9125,0.9432
+reference,TF-IDF (sublinear TF),Human Resources,1.0,0.9,1.0,0.9266
+reference,TF-IDF (sublinear TF),Sales,0.8,0.8,0.8688,0.8512
+strategy,FirstP (truncate to 256),Information Technology,1.0,0.9,1.0,0.8901
+strategy,FirstP (truncate to 256),Engineering,1.0,1.0,1.0,1.0
+strategy,FirstP (truncate to 256),Finance,0.8,0.8,0.6608,0.7163
+strategy,FirstP (truncate to 256),Accounting/Auditing,1.0,0.9,1.0,0.9364
+strategy,FirstP (truncate to 256),Health Care Provider,1.0,1.0,1.0,1.0
+strategy,FirstP (truncate to 256),Marketing,1.0,1.0,1.0,1.0
+strategy,FirstP (truncate to 256),Human Resources,1.0,1.0,1.0,0.9477
+strategy,FirstP (truncate to 256),Sales,1.0,0.9,1.0,0.9266
+strategy,MeanP (average windows),Information Technology,1.0,1.0,1.0,1.0
+strategy,MeanP (average windows),Engineering,1.0,1.0,1.0,1.0
+strategy,MeanP (average windows),Finance,1.0,0.9,1.0,0.8848
+strategy,MeanP (average windows),Accounting/Auditing,1.0,1.0,1.0,1.0
+strategy,MeanP (average windows),Health Care Provider,0.8,0.9,0.786,0.8089
+strategy,MeanP (average windows),Marketing,1.0,1.0,1.0,1.0
+strategy,MeanP (average windows),Human Resources,1.0,1.0,0.9125,0.9432
+strategy,MeanP (average windows),Sales,0.8,0.7,0.7714,0.7096
+strategy,MaxP (best window),Information Technology,1.0,1.0,1.0,1.0
+strategy,MaxP (best window),Engineering,1.0,1.0,1.0,1.0
+strategy,MaxP (best window),Finance,0.8,0.9,0.6608,0.7336
+strategy,MaxP (best window),Accounting/Auditing,1.0,0.9,1.0,0.9364
+strategy,MaxP (best window),Health Care Provider,1.0,0.9,0.8573,0.8412
+strategy,MaxP (best window),Marketing,0.8,0.9,0.8539,0.9052
+strategy,MaxP (best window),Human Resources,1.0,1.0,1.0,0.9511
+strategy,MaxP (best window),Sales,0.8,0.8,0.5478,0.6403
+model,all-MiniLM-L6-v2,Information Technology,1.0,1.0,1.0,1.0
+model,all-MiniLM-L6-v2,Engineering,1.0,1.0,1.0,1.0
+model,all-MiniLM-L6-v2,Finance,0.8,0.9,0.6608,0.7336
+model,all-MiniLM-L6-v2,Accounting/Auditing,1.0,0.9,1.0,0.9364
+model,all-MiniLM-L6-v2,Health Care Provider,1.0,0.9,0.8573,0.8412
+model,all-MiniLM-L6-v2,Marketing,0.8,0.9,0.8539,0.9052
+model,all-MiniLM-L6-v2,Human Resources,1.0,1.0,1.0,0.9511
+model,all-MiniLM-L6-v2,Sales,0.8,0.8,0.5478,0.6403
+model,multi-qa-MiniLM-L6-cos-v1,Information Technology,0.8,0.9,0.8688,0.9149
+model,multi-qa-MiniLM-L6-cos-v1,Engineering,0.8,0.7,0.8688,0.7792
+model,multi-qa-MiniLM-L6-cos-v1,Finance,0.4,0.7,0.5531,0.71
+model,multi-qa-MiniLM-L6-cos-v1,Accounting/Auditing,0.8,0.9,0.8688,0.9149
+model,multi-qa-MiniLM-L6-cos-v1,Health Care Provider,0.6,0.8,0.5296,0.6948
+model,multi-qa-MiniLM-L6-cos-v1,Marketing,1.0,1.0,1.0,1.0
+model,multi-qa-MiniLM-L6-cos-v1,Human Resources,0.8,0.9,0.8539,0.9052
+model,multi-qa-MiniLM-L6-cos-v1,Sales,0.8,0.7,0.8688,0.729
+model,bge-small-en-v1.5 (+query prompt),Information Technology,0.8,0.9,0.8539,0.861
+model,bge-small-en-v1.5 (+query prompt),Engineering,0.8,0.7,0.8688,0.7779
+model,bge-small-en-v1.5 (+query prompt),Finance,0.8,0.8,0.8304,0.7691
+model,bge-small-en-v1.5 (+query prompt),Accounting/Auditing,0.8,0.9,0.8539,0.9052
+model,bge-small-en-v1.5 (+query prompt),Health Care Provider,0.8,0.9,0.6608,0.7799
+model,bge-small-en-v1.5 (+query prompt),Marketing,1.0,0.9,1.0,0.9266
+model,bge-small-en-v1.5 (+query prompt),Human Resources,1.0,0.8,0.589,0.5913
+model,bge-small-en-v1.5 (+query prompt),Sales,1.0,0.9,1.0,0.8783
+model,"bert-base-uncased (vanilla, mean-pooled)",Information Technology,1.0,1.0,1.0,0.9511
+model,"bert-base-uncased (vanilla, mean-pooled)",Engineering,0.6,0.6,0.5296,0.5617
+model,"bert-base-uncased (vanilla, mean-pooled)",Finance,0.8,0.8,0.673,0.6253
+model,"bert-base-uncased (vanilla, mean-pooled)",Accounting/Auditing,1.0,1.0,0.9125,0.9008
+model,"bert-base-uncased (vanilla, mean-pooled)",Health Care Provider,0.8,0.6,0.7409,0.6228
+model,"bert-base-uncased (vanilla, mean-pooled)",Marketing,0.8,0.6,0.6608,0.5767
+model,"bert-base-uncased (vanilla, mean-pooled)",Human Resources,0.6,0.8,0.6992,0.8048
+model,"bert-base-uncased (vanilla, mean-pooled)",Sales,0.4,0.3,0.2627,0.2367
+window,multi-qa-MiniLM-L6-cos-v1 @ 512,Information Technology,1.0,1.0,1.0,0.9558
+window,multi-qa-MiniLM-L6-cos-v1 @ 512,Engineering,0.6,0.7,0.6992,0.7314
+window,multi-qa-MiniLM-L6-cos-v1 @ 512,Finance,0.8,0.8,0.8688,0.8512
+window,multi-qa-MiniLM-L6-cos-v1 @ 512,Accounting/Auditing,1.0,1.0,1.0,1.0
+window,multi-qa-MiniLM-L6-cos-v1 @ 512,Health Care Provider,0.8,0.9,0.8688,0.9149
+window,multi-qa-MiniLM-L6-cos-v1 @ 512,Marketing,1.0,1.0,1.0,1.0
+window,multi-qa-MiniLM-L6-cos-v1 @ 512,Human Resources,1.0,1.0,1.0,1.0
+window,multi-qa-MiniLM-L6-cos-v1 @ 512,Sales,1.0,0.8,0.8152,0.6939
+window,bge-small-en-v1.5 (+query prompt) @ 512,Information Technology,0.8,0.9,0.786,0.8611
+window,bge-small-en-v1.5 (+query prompt) @ 512,Engineering,0.8,0.8,0.8539,0.8416
+window,bge-small-en-v1.5 (+query prompt) @ 512,Finance,1.0,0.7,1.0,0.791
+window,bge-small-en-v1.5 (+query prompt) @ 512,Accounting/Auditing,1.0,0.9,1.0,0.9216
+window,bge-small-en-v1.5 (+query prompt) @ 512,Health Care Provider,1.0,0.9,1.0,0.9337
+window,bge-small-en-v1.5 (+query prompt) @ 512,Marketing,1.0,0.9,1.0,0.9337
+window,bge-small-en-v1.5 (+query prompt) @ 512,Human Resources,1.0,1.0,0.7995,0.8236
+window,bge-small-en-v1.5 (+query prompt) @ 512,Sales,0.8,0.8,0.8688,0.7085
+window,bert-base-uncased @ 512,Information Technology,0.8,0.8,0.6584,0.6575
+window,bert-base-uncased @ 512,Engineering,0.6,0.4,0.3594,0.3066
+window,bert-base-uncased @ 512,Finance,0.8,0.7,0.6012,0.5137
+window,bert-base-uncased @ 512,Accounting/Auditing,0.8,0.9,0.7409,0.8318
+window,bert-base-uncased @ 512,Health Care Provider,1.0,0.8,0.8573,0.7654
+window,bert-base-uncased @ 512,Marketing,0.6,0.8,0.5525,0.7096
+window,bert-base-uncased @ 512,Human Resources,0.4,0.6,0.3601,0.5211
+window,bert-base-uncased @ 512,Sales,0.2,0.3,0.214,0.2385
+preprocessing,Raw text,Information Technology,1.0,1.0,1.0,1.0
+preprocessing,Raw text,Engineering,1.0,1.0,1.0,1.0
+preprocessing,Raw text,Finance,0.8,0.9,0.6608,0.7336
+preprocessing,Raw text,Accounting/Auditing,1.0,0.9,1.0,0.9364
+preprocessing,Raw text,Health Care Provider,1.0,0.9,0.8573,0.8412
+preprocessing,Raw text,Marketing,0.8,0.9,0.8539,0.9052
+preprocessing,Raw text,Human Resources,1.0,1.0,1.0,0.9511
+preprocessing,Raw text,Sales,0.8,0.8,0.5478,0.6403
+preprocessing,Lower + Tech Regex + SW,Information Technology,1.0,1.0,1.0,0.9537
+preprocessing,Lower + Tech Regex + SW,Engineering,0.8,0.8,0.6608,0.6591
+preprocessing,Lower + Tech Regex + SW,Finance,0.8,0.6,0.6608,0.5156
+preprocessing,Lower + Tech Regex + SW,Accounting/Auditing,1.0,1.0,1.0,1.0
+preprocessing,Lower + Tech Regex + SW,Health Care Provider,1.0,0.8,0.8869,0.6983
+preprocessing,Lower + Tech Regex + SW,Marketing,1.0,0.9,1.0,0.9306
+preprocessing,Lower + Tech Regex + SW,Human Resources,1.0,1.0,1.0,0.9558
+preprocessing,Lower + Tech Regex + SW,Sales,0.8,0.7,0.6278,0.6286
+preprocessing,+ Porter stemming,Information Technology,0.8,0.8,0.8539,0.8358
+preprocessing,+ Porter stemming,Engineering,0.8,0.8,0.8688,0.8415
+preprocessing,+ Porter stemming,Finance,0.8,0.7,0.7429,0.7033
+preprocessing,+ Porter stemming,Accounting/Auditing,1.0,0.9,0.6765,0.7117
+preprocessing,+ Porter stemming,Health Care Provider,0.8,0.8,0.8304,0.8166
+preprocessing,+ Porter stemming,Marketing,1.0,1.0,1.0,1.0
+preprocessing,+ Porter stemming,Human Resources,1.0,0.9,0.8573,0.8438
+preprocessing,+ Porter stemming,Sales,1.0,0.8,0.7995,0.7342

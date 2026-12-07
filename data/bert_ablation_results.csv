@@ -1,0 +1,16 @@
+group,config,device,model,strategy,max_seq_length,preprocessing,P@5,P@10,NDCG@5,NDCG@10,mean_query_ms,num_windows,index_time_s,index_mb
+reference,Jaccard (default preprocessing),cpu,-,-,0,default,0.85,0.825,0.8095,0.7828,75.859,0,1.365,289.716
+reference,TF-IDF (sublinear TF),cpu,-,-,0,default,0.85,0.8625,0.8143,0.8231,0.198,0,2.372,43.268
+strategy,FirstP (truncate to 256),mps,all-MiniLM-L6-v2,firstp,256,none,0.975,0.9375,0.9576,0.9271,5.034,10000,16.044,14.725
+strategy,MeanP (average windows),mps,all-MiniLM-L6-v2,meanp,256,none,0.95,0.9375,0.9337,0.9183,5.015,33088,42.489,14.725
+strategy,MaxP (best window),mps,all-MiniLM-L6-v2,maxp,256,none,0.925,0.925,0.865,0.876,5.387,33088,41.179,48.545
+model,all-MiniLM-L6-v2,mps,all-MiniLM-L6-v2,maxp,256,none,0.925,0.925,0.865,0.876,5.387,33088,41.179,48.545
+model,multi-qa-MiniLM-L6-cos-v1,mps,multi-qa-MiniLM-L6-cos-v1,maxp,256,none,0.75,0.825,0.8015,0.831,5.774,33088,41.222,48.545
+model,bge-small-en-v1.5 (+query prompt),mps,bge-small-en-v1.5,maxp,256,none,0.875,0.85,0.8321,0.8112,8.624,33088,76.369,48.545
+model,"bert-base-uncased (vanilla, mean-pooled)",mps,bert-base-uncased,maxp,256,none,0.75,0.7125,0.6848,0.66,10.859,33088,362.595,97.014
+window,multi-qa-MiniLM-L6-cos-v1 @ 512,mps,multi-qa-MiniLM-L6-cos-v1,maxp,512,none,0.9,0.9,0.9065,0.8934,5.186,18989,56.267,27.892
+window,bge-small-en-v1.5 (+query prompt) @ 512,mps,bge-small-en-v1.5,maxp,512,none,0.925,0.8625,0.9135,0.8519,8.332,18989,91.948,27.892
+window,bert-base-uncased @ 512,mps,bert-base-uncased,maxp,512,none,0.65,0.6625,0.543,0.568,10.226,18989,352.579,55.708
+preprocessing,Raw text,mps,all-MiniLM-L6-v2,maxp,256,none,0.925,0.925,0.865,0.876,5.387,33088,41.179,48.545
+preprocessing,Lower + Tech Regex + SW,mps,all-MiniLM-L6-v2,maxp,256,lowercase_stopwords,0.925,0.85,0.8546,0.7927,5.659,23897,54.177,35.082
+preprocessing,+ Porter stemming,mps,all-MiniLM-L6-v2,maxp,256,lowercase_stopwords_stem,0.9,0.8375,0.8287,0.8109,5.955,31161,69.486,45.722

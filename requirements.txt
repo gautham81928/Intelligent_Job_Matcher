@@ -1,0 +1,16 @@
+# Tested with Python 3.13 (versions below are the ones the results were produced with).
+# Set up:  python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+
+# Shared (Jaccard, TF-IDF, benchmarks, tests)
+numpy>=2.5
+pandas>=3.1
+scipy>=1.18
+scikit-learn>=1.9
+pytest>=9.2
+
+# BERT embeddings (bert_matcher.py, benchmark_bert.py)
+torch>=2.15
+sentence-transformers>=6.3
+transformers>=5.26
+nltk>=3.10        # Porter stemmer for the preprocessing ablation only
+psutil>=7.2       # process memory in the BERT benchmark
